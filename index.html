@@ -1,6 +1,8 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
         <title>42</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name='Author' content='Endre Vestbø¸'>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,9 +13,25 @@
                 align-items: center;
                 background-color: #000000; 
                 color: hotpink; 
+                box-sizing: border-box;
                 display: flex;
                 flex-direction: column;
                 font-family: 'Roboto', sans-serif;
+                justify-content: center;
+                margin: 0;
+                min-height: 100vh;
+                min-height: 100dvh;
+                padding: 16px;
+            }
+            h1 {
+                margin: 0 0 16px;
+                text-align: center;
+            }
+            pre {
+                /* 39 columns x 28 rows: shrink the font so the whole fish fits narrow or short screens */
+                font-size: min(13px, calc((100vw - 32px) / 24), calc((100vh - 110px) / 36));
+                line-height: 1.2;
+                margin: 0 0 1.5em;
             }
             a, a:visited {
                 color: hotpink;
@@ -40,7 +58,7 @@
         <pre>
             .ed$$$F
           z$$$$$$"
-         4$$$$$$F          .$*"""*$P          
+         4$$$$$$F          .$*"""*$P
          $$$$$$$be.       z"     z"
        z" $        *c    e"     /
       P   '           "*"
@@ -65,9 +83,8 @@ o  $$$$$$$$$$.                    "c
              ^*$e.                   $
                 "$$$c                ^F
                    ^*$$$e.           JF
-                         "**$$$beee$$P
-        </pre>
-        <div id="skipsalmon"/>
+                         "**$$$beee$$P</pre>
+        <div id="skipsalmon"></div>
         <a href="https://www.linkedin.com/in/endrevestbo/">&gt; My LinkedIn Profile &lt;</a>
     </body>
 </html>
